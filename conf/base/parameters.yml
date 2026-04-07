@@ -1,0 +1,12 @@
+estrategia_nulos: "median"
+umbral_outliers: 3.0
+
+columnas_fecha:
+  - fecha_envio
+  - fecha_entrega
+  - fecha_incidencia
+
+columnas_string:
+  - estado_envio
+  - tipo_incidencia
+  - conductor

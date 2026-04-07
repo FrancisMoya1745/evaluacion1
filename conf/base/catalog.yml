@@ -1,0 +1,70 @@
+# ===== DATOS CRUDOS =====
+envios_raw:
+  type: pandas.CSVDataset
+  filepath: data/01_raw/envios.csv
+  load_args:
+    encoding: latin1
+    encoding_errors: ignore
+
+rutas_raw:
+  type: pandas.CSVDataset
+  filepath: data/01_raw/rutas.csv
+  load_args:
+    encoding: latin1
+    encoding_errors: ignore
+
+vehiculos_raw:
+  type: pandas.CSVDataset
+  filepath: data/01_raw/vehiculos.csv
+  load_args:
+    encoding: latin1
+    encoding_errors: ignore
+
+incidencias_raw:
+  type: pandas.CSVDataset
+  filepath: data/01_raw/incidencias.csv
+  load_args:
+    encoding: latin1
+    encoding_errors: ignore
+
+# ===== DATOS LIMPIOS (Formato Seguro Windows) =====
+envios_cleaned:
+  type: pandas.CSVDataset
+  filepath: data/02_intermediate/envios_cleaned.csv
+  save_args:
+    index: False
+    encoding: utf-8-sig
+
+rutas_cleaned:
+  type: pandas.CSVDataset
+  filepath: data/02_intermediate/rutas_cleaned.csv
+  save_args:
+    index: False
+    encoding: utf-8-sig
+
+vehiculos_cleaned:
+  type: pandas.CSVDataset
+  filepath: data/02_intermediate/vehiculos_cleaned.csv
+  save_args:
+    index: False
+    encoding: utf-8-sig
+
+incidencias_cleaned:
+  type: pandas.CSVDataset
+  filepath: data/02_intermediate/incidencias_cleaned.csv
+  save_args:
+    index: False
+    encoding: utf-8-sig
+
+# ===== DATOS INTEGRADOS =====
+logistica_integrada:
+  type: pandas.CSVDataset
+  filepath: data/03_primary/logistica_integrada.csv
+  save_args:
+    index: False
+    encoding: utf-8-sig
+
+# ===== REPORTES =====
+reporte_validacion:
+  type: pandas.JSONDataset
+  filepath: data/08_reporting/reporte_validacion.json
